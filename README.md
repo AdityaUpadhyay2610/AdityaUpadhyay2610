@@ -10,7 +10,6 @@ My focus is on building real, working software—not just passing exams. I enjoy
 
 ### 💻 Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=microsoft-sql-server&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![HTML5/CSS3](https://img.shields.io/badge/HTML5_&_CSS3-E34F26?style=flat&logo=html5&logoColor=white)
