@@ -4,7 +4,7 @@
 
 I build scalable, production-oriented web applications with responsive interfaces, secure REST APIs, role-based access, and reliable database workflows.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-five-navy-ukatnz96o4.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://adityaupadhya-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-upadhyay-1822622b7)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aditya2610upadhyay@gmail.com)
 
@@ -90,13 +90,13 @@ A responsive personal portfolio with motion, 3D elements, and a custom visual sy
 
 ## Experience
 
-**Full-Stack Development with AI — Sheryians Coding School**
-*June 2026 — Present*
+**Frontend Development - Internshala**
+*June 2025 — August 2025*
 
-- Develop full-stack applications and integrate external services into responsive workflows
-- Build Node.js and Express.js APIs, authentication flows, and data validation
+- Develop frontend applications and services into responsive workflows
 - Create React and Tailwind interfaces with interactive and AI-powered features
-
+- Worked on hands on labs and projects
+  
 ## GitHub Activity
 
 ![Aditya's GitHub stats](https://github-readme-stats.vercel.app/api?username=AdityaUpadhyay2610&show_icons=true&hide_border=true&theme=transparent)
