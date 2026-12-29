@@ -7,6 +7,7 @@ I build scalable, production-oriented web applications with responsive interface
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://adityaupadhya-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-upadhyay-1822622b7)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aditya2610upadhyay@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-Download%20PDF-D97706?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Aditya_Upadhyay_Resume.pdf)
 
 ---
 
